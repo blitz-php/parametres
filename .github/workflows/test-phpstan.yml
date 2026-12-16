@@ -5,7 +5,7 @@ name: PHPStan
 on:
   pull_request:
     branches:
-      - 'devs'
+      - '*.x'
     paths:
       - 'src/**.php'
       - composer.json
@@ -14,7 +14,7 @@ on:
       - '.github/workflows/test-phpstan.yml'
   push:
     branches:
-      - 'devs'
+      - '*.x'
     paths:
       - 'src/**.php'
       - composer.json
