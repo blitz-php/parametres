@@ -48,5 +48,5 @@ jobs:
           coverage: xdebug
       - name: Install dependencies
         run: composer install --no-interaction
-      - name: Run Kahlan
-        run: vendor/bin/kahlan
+      - name: Run Spec
+        run: vendor/bin/spec

@@ -31,7 +31,7 @@ Filters::apply($this, 'reporting', function($next) {
 });
 
 Filters::apply($this, 'coverage', function($next) {
-    if (!extension_loaded('xdebug') && PHP_SAPI !== 'phpdbg') {
+    if (!$this->commandLine()->exists('coverage') || (!extension_loaded('xdebug') && PHP_SAPI !== 'phpdbg')) {
         return;
     }
     $reporters = $this->reporters();
