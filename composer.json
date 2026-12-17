@@ -21,7 +21,7 @@
         "blitz-php/coding-standard": "^1.6",
         "blitz-php/database": "^1.4",
         "blitz-php/framework": "^1.0",
-        "kahlan/kahlan": "^6.1.0",
+        "blitz-php/spec": "^1.0",
         "phpstan/phpstan": "^2.1.42"
     },
     "autoload": {
@@ -41,10 +41,10 @@
         }
     },
     "scripts": {
-        "test": "vendor/bin/kahlan",
+        "test": "vendor/bin/spec",
 		"test:cov": [
 			"Composer\\Config::disableProcessTimeout",
-			"vendor/bin/kahlan --coverage=4 --reporter=verbose --clover=clover.xml"
+			"vendor/bin/spec --coverage=4 --reporter=verbose --clover=clover.xml"
 		],
 		"cs": [
             "Composer\\Config::disableProcessTimeout",
